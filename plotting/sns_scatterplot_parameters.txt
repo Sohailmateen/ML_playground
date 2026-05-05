@@ -1,0 +1,170 @@
+# Seaborn `scatterplot()` – Complete Parameter Cheat Sheet
+
+## Basic Usage
+
+```python
+sns.scatterplot(data=df, x='col1', y='col2')
+```
+
+---
+
+## 1. Core Parameters
+
+| Parameter | Description                |
+| --------- | -------------------------- |
+| `data`    | DataFrame containing data  |
+| `x`, `y`  | Variables for x and y axes |
+
+---
+
+## 2. Semantic Mappings (Key Features)
+
+| Parameter | Description                     |
+| --------- | ------------------------------- |
+| `hue`     | Color points by a variable      |
+| `size`    | Scale point sizes by a variable |
+| `style`   | Marker style by category        |
+
+### Example
+
+```python
+sns.scatterplot(data=df, x='cgpa', y='package', hue='gender')
+```
+
+---
+
+## 3. Appearance Controls
+
+| Parameter | Description                                                    |
+| --------- | -------------------------------------------------------------- |
+| `palette` | Color palette (`'deep'`, `'muted'`, `'coolwarm'`, `'viridis'`) |
+| `color`   | Single color for all points                                    |
+| `alpha`   | Transparency (0–1)                                             |
+| `s`       | Fixed marker size                                              |
+| `marker`  | Marker shape (`'o'`, `'*'`, `'s'`, `'^'`, `'X'`)               |
+
+### Example
+
+```python
+sns.scatterplot(data=df, x='cgpa', y='package', s=100, alpha=0.6, marker='*')
+```
+
+---
+
+## 4. Size Customization
+
+| Parameter | Description                            |
+| --------- | -------------------------------------- |
+| `sizes`   | Tuple defining size range `(min, max)` |
+
+### Example
+
+```python
+sns.scatterplot(data=df, x='cgpa', y='package', size='internships', sizes=(20, 200))
+```
+
+---
+
+## 5. Style Customization
+
+| Parameter | Description                          |
+| --------- | ------------------------------------ |
+| `markers` | Dictionary mapping category → marker |
+
+### Example
+
+```python
+sns.scatterplot(
+    data=df,
+    x='cgpa',
+    y='package',
+    style='gender',
+    markers={'Male': '*', 'Female': 'o'}
+)
+```
+
+---
+
+## 6. Normalization
+
+| Parameter   | Description            |
+| ----------- | ---------------------- |
+| `hue_norm`  | Normalize numeric hue  |
+| `size_norm` | Normalize size scaling |
+
+---
+
+## 7. Legend Control
+
+| Parameter | Description                               |
+| --------- | ----------------------------------------- |
+| `legend`  | `'auto'`, `'brief'`, `'full'`, or `False` |
+
+---
+
+## 8. Edge Styling
+
+| Parameter   | Description                |
+| ----------- | -------------------------- |
+| `edgecolor` | Border color of markers    |
+| `linewidth` | Thickness of marker border |
+
+### Example
+
+```python
+sns.scatterplot(data=df, x='cgpa', y='package', edgecolor='black', linewidth=1)
+```
+
+---
+
+## 9. Axes Control
+
+| Parameter | Description            |
+| --------- | ---------------------- |
+| `ax`      | Matplotlib axes object |
+
+---
+
+## 10. Miscellaneous
+
+| Parameter    | Description                           |
+| ------------ | ------------------------------------- |
+| `zorder`     | Layer order of plot elements          |
+| `rasterized` | Optimize rendering for large datasets |
+| `dodge`      | Separate overlapping categories       |
+
+---
+
+## 11. Full Example
+
+```python
+sns.scatterplot(
+    data=df,
+    x='cgpa',
+    y='package',
+    hue='gender',
+    size='internships',
+    style='gender',
+    palette='coolwarm',
+    sizes=(20, 200),
+    marker='*',
+    alpha=0.7,
+    edgecolor='black',
+    linewidth=1,
+    legend='full'
+)
+
+plt.ylabel('package (in lpa)')
+plt.show()
+```
+
+---
+
+## 12. Tips
+
+* Use `alpha < 1` when points overlap
+* Combine `hue` and `style` for better categorical distinction
+* Use `sizes` instead of fixed `s` for dynamic scaling
+* Keep visualizations simple and readable
+
+---

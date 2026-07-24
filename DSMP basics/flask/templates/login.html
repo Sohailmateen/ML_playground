@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | Login page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login_style.css') }}">
+</head>
+<body>
+
+    {% if message == "Registration successful" %}
+    <p style='color:green'>{{message}}</p>
+        <h1>
+            Welcome!
+        </h1>
+    {% elif message == "incorrect email/password" %}
+    <p style='color:red'>{{message}}</p>
+
+    {% else %}
+        <h1>
+            Welcome <br> Back
+        </h1>
+        <p>Hey! Good to see you again</p>
+    {% endif %}
+
+    
+
+
+    <form action="/perform_login" method="post">
+        
+        <input type="email" placeholder="email" name = "user_email"> <br> <br>
+        <input type="password" placeholder="password" name = "user_password">
+        <br><br>
+
+        <input type="checkbox">
+        <label for="" id='Remember'>Remember me</label>
+        <label for="" id='forgot_pass'><a href="">Forgot password?</a></label>
+        <br><br>
+
+        <input type="submit" value='SIGN IN'>
+
+    </form>
+
+    <p id='no_acc_sign_up'>Don't have an account? <a href="/register">Sign up</a></p>
+
+
+</body>
+</html>

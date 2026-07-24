@@ -1,0 +1,13 @@
+body{
+    font-family:'Poppins', sans-serif;
+    color:black;
+    background-color: beige;
+}
+/* h1{
+    font-family: 'Poppins',sans-serif;
+    color:black 
+}*/
+
+#Remember,#no_acc_sign_up{
+    font-size:small;
+}

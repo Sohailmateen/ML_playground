@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NLP APP | Registration page</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='register_style.css') }}"
+    />
+  </head>
+  <body>
+    <h1>Sign Up</h1>
+    <p>hello! let's join with us</p>
+
+     {% if message %}
+    <p style='color:red'>{{message}}</p>
+    {% endif %}
+
+    <form action="/perform_registration" method="post">
+    
+        <input type="text" name="user_name" placeholder="Username" /><br><br>
+        
+        <input type="email" name="user_email" placeholder="Email" required /><br><br>
+        
+        <input type="password" name="user_password" placeholder="Password" required />
+        <br><br>
+
+        <input type="checkbox" name="policy_check" required />
+        <label id="policy">I agree with privacy policy</label>
+        <br><br>
+
+        <input type="submit" value="SIGN UP"/>
+    </form>
+
+
+    <p id="have_acc_sign_in">You already have an account? <a href="/">Sign in</a></p>
+  </body>
+</html>

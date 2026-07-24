@@ -1,0 +1,9 @@
+body{
+    font-family:'Poppins', sans-serif;
+    color:black;
+    background-color: beige;
+}
+
+#policy,#forgot_pass,#have_acc_sign_in{
+    font-size:small;
+}

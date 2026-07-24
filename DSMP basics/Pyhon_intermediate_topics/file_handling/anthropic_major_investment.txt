@@ -1,0 +1,9 @@
+ 
+    In September 2023, Amazon announced a partnership with Anthropic. ,
+    Amazon became a minority stakeholder by initially investing $1.25 billion and planning a total investment of $4 billion.[8] 
+    The remaining $2.75 billion was invested in March 2024.[17] In November 2024, Amazon invested another $4 billion, doubling its total investment.[18] 
+    As part of the deal, Anthropic uses Amazon Web Services (AWS) as its primary cloud provider and makes its AI models available to AWS customers.[8]
+
+    In October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time.[10] 
+    In March 2025, Google agreed to invest another $1 billion in Anthropic.[19]
+        

@@ -1,0 +1,19 @@
+
+    Anthropic PBC is an American artificial intelligence (AI) company headquartered in San Francisco. 
+    It has developed a family of large language models (LLMs) named Claude. 
+    The company researches and develops AI to "study their safety properties at the technological frontier" 
+    and use this research to deploy safe models for the public.[6]
+
+    Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, 
+    who serve as president and CEO, respectively.[7] In September 2023, Amazon announced an investment of up to $4 billion. 
+    Google committed $2 billion the next month.[8][9][10] As of November 2025, Anthropic has an estimated value of $350 billion.[11]
+    Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, 
+    the latter of whom was OpenAI's Vice President of Research.[12][13]
+
+    In April 2022, Anthropic announced it had received $580 million in funding,[14] 
+    including a $500 million investment from FTX under the leadership of Sam Bankman-Fried.[15][3]
+
+    In the summer of 2022, Anthropic finished training the first version of Claude but did not release it, 
+    citing the need for further internal safety testing and a desire to avoid initiating a potentially hazardous race 
+    to develop increasingly powerful AI systems.[16]
+    
